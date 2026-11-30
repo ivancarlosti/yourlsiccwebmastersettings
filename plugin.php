@@ -3,7 +3,7 @@
 Plugin Name: ICC Webmaster Settings
 Plugin URI: https://github.com/ivancarlosti/yourlsiccwebmastersettings
 Description: This YOURLS plugin make it possible to change several settings like logo, title, page footer, add custom CSS, customize favicon lines, add reCAPTCHA, 2FA and per-domain/page redirects into your YOURLS installation.
-Version: 3.1.1
+Version: 3.4.0
 Author: Ivan Carlos
 Author URI: https://ivancarlos.com.br/
 */
