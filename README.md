@@ -274,9 +274,17 @@ version and one minimum PHP version.
 
 ## Screenshots
 
-<img width="2036" height="1978" alt="Webmaster Settings" src="https://github.com/user-attachments/assets/1c7b614a-abdf-4578-9919-2e0c93b4031e" />
+### Webmaster Settings
 
-<img width="2036" height="1234" alt="Webmaster Settings" src="https://github.com/user-attachments/assets/ee0948ad-a686-4ca8-baec-ce13125de7b2" />
+<img width="2040" height="1542" alt="Webmaster Settings: logo, title, footer, custom CSS, favicon, reCAPTCHA and meta redirect options" src="docs/screenshots/webmaster-settings.png" />
+
+<img width="2040" height="1270" alt="Webmaster Settings: redirect code, domain and page redirects, interface options and 2FA" src="docs/screenshots/webmaster-settings-advanced.png" />
+
+### OpenID Connect
+
+<img width="2040" height="1831" alt="OpenID Connect: quick setup and client settings" src="docs/screenshots/openid-connect.png" />
+
+<img width="2040" height="970" alt="OpenID Connect: user, authorization and log settings" src="docs/screenshots/openid-connect-advanced.png" />
 
 ## CSS snippet suggestion
 
