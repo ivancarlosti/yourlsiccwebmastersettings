@@ -3,7 +3,7 @@
 Plugin Name: ICC Webmaster Settings
 Plugin URI: https://github.com/ivancarlosti/yourlsiccwebmastersettings
 Description: This YOURLS plugin makes it possible to change several settings like logo, title, page footer, add custom CSS, customize favicon lines, add reCAPTCHA, 2FA and per-domain/page redirects, and it now includes OpenID Connect Single Sign-On (SSO).
-Version: 3.4.1
+Version: 4.0.0
 Requires PHP: 8.2
 Author: Ivan Carlos
 Author URI: https://ivancarlos.com.br/
@@ -14,7 +14,7 @@ if (!defined('YOURLS_ABSPATH'))
     die();
 
 // Plugin version (kept in sync with the header above by the release pipeline).
-define('ICC_WEBMASTER_VERSION', '3.4.1');
+define('ICC_WEBMASTER_VERSION', '4.0.0');
 
 // Minimum supported PHP version. Kept in sync with the "Requires PHP" header,
 // composer.json, the plugin pages and the README; tests/validate-plugin-layout.php
