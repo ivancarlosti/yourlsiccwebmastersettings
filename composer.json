@@ -1,0 +1,20 @@
+{
+    "name": "ivancarlosti/yourlsiccwebmastersettings",
+    "description": "ICC Webmaster Settings for YOURLS: logo, title, footer, favicon, custom CSS, reCAPTCHA, 2FA, per-domain/page redirects and OpenID Connect Single Sign-On.",
+    "type": "yourls-plugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ivan Carlos",
+            "email": "ivan@ivancarlos.com.br",
+            "homepage": "https://ivancarlos.com.br"
+        }
+    ],
+    "require": {
+        "php": ">=8.2"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
