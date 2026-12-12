@@ -319,7 +319,7 @@ input {
 [contributing]: https://docs.github.com/en/articles/setting-guidelines-for-repository-contributors
 [security]: https://docs.github.com/en/code-security/getting-started/adding-a-security-policy-to-your-repository
 [support]: https://docs.github.com/en/articles/adding-support-resources-to-your-project
-[it]: https://docs.github.com/en/communities/using-templates-to-encourage-useful-contributions/creating-a-pull-request-template-for-your-repository
-[prt]: https://docs.github.com/en/communities/using-templates-to-encourage-useful-contributions/configuring-the-template-chooser
+[it]: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository#configuring-the-template-chooser
+[prt]: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/creating-a-pull-request-template-for-your-repository
 [funding]: https://docs.github.com/en/articles/displaying-a-sponsor-button-in-your-repository
 [ivancarlos]: https://ivancarlos.me
